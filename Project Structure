@@ -1,0 +1,22 @@
+portfolio-project/
+├─ package.json
+├─ tailwind.config.js
+├─ postcss.config.js
+├─ public/
+│  ├─ index.html
+│  └─ resume.pdf (placeholder)
+└─ src/
+   ├─ App.jsx
+   ├─ index.js
+   └─ assets/ (images, if any)
+portfolio-project/
+├─ package.json
+├─ tailwind.config.js
+├─ postcss.config.js
+├─ public/
+│  ├─ index.html
+│  └─ resume.pdf (placeholder)
+└─ src/
+   ├─ App.jsx
+   ├─ index.js
+   └─ assets/ (images, if any)
